@@ -19,7 +19,7 @@ Structure follows(this information was acquired from another github repo, but I 
 		SPDB 	//	Shader debugging info (new-style)
 		STAT 	//	Statistics. Useful statistics about the shader, such as instruction count, declaration count, etc.
 
-}
+	}
 	
 	DXBL {
 
@@ -33,7 +33,7 @@ Structure follows(this information was acquired from another github repo, but I 
 		04 byte SHDR chunk offset
 		04 byte STAT chunk offset
 
-}
+	}
 	
 	CHUNKS {
 		

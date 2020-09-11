@@ -4,7 +4,8 @@ Found in ./, handles graphics drawing
 
 Structure follows(this information was acquired from another github repo, but I have lost the link, will update when I find the information again):
 
-Chunk type
+	Chunk type {
+
 		ICFE 	//	Interface. Describes any interfaces, and implementing classes, present in the source HLSL.
 		ISGN 	//	Input signature
 		OSG5 	//	Output signature (SM5)
@@ -17,8 +18,11 @@ Chunk type
 		SHEX 	//	Shader (SM5)
 		SPDB 	//	Shader debugging info (new-style)
 		STAT 	//	Statistics. Useful statistics about the shader, such as instruction count, declaration count, etc.
+
+}
 	
-	DXBL
+	DXBL {
+
 		16 byte Checksum	//	Proprietary, likely cannot determine
 		04 byte ???			//	Always 1
 		04 byte File byte size
@@ -28,6 +32,8 @@ Chunk type
 		04 byte OSGN chunk offset
 		04 byte SHDR chunk offset
 		04 byte STAT chunk offset
+
+}
 	
 	CHUNKS {
 		
